@@ -1,7 +1,6 @@
 Welcome to the 3_month_corse_2022 wiki!
 ## [[概要とスケジュール|概要とスケジュール]]
 ## メニュー
-### [[basic learning|basic learning]]
 ### [[UKR|UKR]]
 ### [[TUKR|TUKR]]
 ### [[UKR2|UKR2]]
