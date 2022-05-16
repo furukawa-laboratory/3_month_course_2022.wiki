@@ -32,9 +32,9 @@ extra
 
 ## 参考資料
 1. 関係データについて
-　　- [広渡さんの説明資料](https://www.dropbox.com/work/fLab-Users/20_hirowatari/TUKR%20説明資料?preview=TUKR.pptx)
-　　- [宮崎さんの説明資料](https://www.dropbox.com/s/65nb962xcyxqag2/素材.pptx?dl=0)
-　　- [岩崎さんの説明資料](https://www.dropbox.com/work/fLab-Users/11%20岩崎/Zemi/20150428_Lecture?preview=150428_Lecture_print.pptx#)
+- [広渡さんの説明資料](https://www.dropbox.com/work/fLab-Users/20_hirowatari/TUKR%20説明資料?preview=TUKR.pptx)
+- [宮崎さんの説明資料](https://www.dropbox.com/s/65nb962xcyxqag2/素材.pptx?dl=0)
+- [岩崎さんの説明資料](https://www.dropbox.com/work/fLab-Users/11%20岩崎/Zemi/20150428_Lecture?preview=150428_Lecture_print.pptx#)
 2. TUKRの数式集(準備中)
 3. [TUKRのNC原稿]()
 
