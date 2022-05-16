@@ -4,16 +4,18 @@
 ## 獲得スキルセット
 minimum
 - 関係データについて理解し、関係データとは何か説明できる。
+- TUKRのタスク設定について理解し、数式やアルゴリズムの各ステップを説明できる。
 - data_scrach.pyの穴埋めを行い関係データの人工データを作成する。
 - UKRの実装ファイルを改良してTUKRを実装する。
 
 standard
 - 欠損データを実装する
+- 手動微分で実装する。
 - 描画方法を変更する(準備中)
 - クロステストの実装(準備中)
 
 extra
-- 手動微分での実装。
+- 手動微分を数式的に導くことができる。
 - 実データでの実装。(動物データやNIPSデータなど)
 
 ## ファイルの説明
@@ -22,7 +24,14 @@ extra
 
 ## 実装ステップ
 1. 関係データをスクラッチ実装しよう。
+> こんな感じのデータを作りましょう
+> 
+> ![tukr_data](https://user-images.githubusercontent.com/52646224/168508217-2f25923b-76f1-40ba-8520-96a99a27e462.png)
 2. UKR実装ファイルを用いてTUKRを実装しよう。
+> とりあえず写像を描画しましょう
+> ![TUKR_result](https://user-images.githubusercontent.com/52646224/168508418-66d5ed49-26de-49ee-a06d-29d38ee78f39.mp4)
+
+
 3. パラメータの変更を行い学習経過を観察する。
 
 ## みんなへのお願い（プルリクの完成度で評価するのでちゃんとまとめよう）
@@ -36,5 +45,7 @@ extra
 - [宮崎さんの説明資料](https://www.dropbox.com/s/65nb962xcyxqag2/素材.pptx?dl=0)
 - [岩崎さんの説明資料](https://www.dropbox.com/work/fLab-Users/11%20岩崎/Zemi/20150428_Lecture?preview=150428_Lecture_print.pptx#)
 2. TUKRの数式集(準備中)
-3. [TUKRのNC原稿]()
+3. TUKRのNC原稿、手動微分を実装する際はこちらを参考にしてください。
+- [NC_miyazaki.pdf](https://github.com/furukawa-laboratory/3_month_course_2022/files/8696674/NC_miyazaki.pdf)
+
 
