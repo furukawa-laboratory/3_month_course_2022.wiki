@@ -7,16 +7,18 @@ minimum
 - TUKRのタスク設定について理解し、数式やアルゴリズムの各ステップを説明できる。
 - data_scrach.pyの穴埋めを行い関係データの人工データを作成する。
 - UKRの実装ファイルを改良してTUKRを実装する。
+- 正則化項の実装と確認。
 
 standard
 - 欠損データを実装する
 - 手動微分で実装する。
 - 描画方法を変更する(準備中)
 - クロステストの実装(準備中)
+- 実データでの実装。(動物データやNIPSデータなど)
 
 extra
 - 手動微分を数式的に導くことができる。
-- 実データでの実装。(動物データやNIPSデータなど)
+
 
 ## ファイルの説明
 - sampleフォルダ：答えを入れてます。
@@ -49,8 +51,6 @@ extra
 - [宮崎さんの説明資料](https://www.dropbox.com/s/65nb962xcyxqag2/素材.pptx?dl=0)
 - [岩崎さんの説明資料](https://www.dropbox.com/work/fLab-Users/11%20岩崎/Zemi/20150428_Lecture?preview=150428_Lecture_print.pptx#)
 2. TUKRの数式集
-- [TUKR_Formulr_collection.pdf](https://github.com/furukawa-laboratory/3_month_course_2022/files/8698649/TUKR_Formulr_collection.pdf)
+- [数式集](https://github.com/furukawa-laboratory/3_month_course_2022/blob/TUKR_Lecture_course/Lecture_TUKR/TUKR_Formulr_collection.pdf)
 3. TUKRのNC原稿、手動微分を実装する際はこちらを参考にしてください。
-- [NC_miyazaki.pdf](https://github.com/furukawa-laboratory/3_month_course_2022/files/8696674/NC_miyazaki.pdf)
-
-
+- [TUKRのNC原稿](https://github.com/furukawa-laboratory/3_month_course_2022/blob/TUKR_Lecture_course/Lecture_TUKR/NC_miyazaki.pdf)
