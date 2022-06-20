@@ -3,7 +3,7 @@ Welcome to the 3_month_corse_2022 wiki!
 ## メニュー
 ### [[UKR|UKR]]
 ### [[TUKR|TUKR]]
-### [[UKR2|UKR2]]
+### [[顔画像|顔画像]]
 ## その他
 ### [[gitの使い方|gitの使い方]]
 ### [[3ヶ月レポート|３ヶ月レポート]]
